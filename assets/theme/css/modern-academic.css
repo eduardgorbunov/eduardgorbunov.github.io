@@ -2506,6 +2506,10 @@ main > section[id],
   margin-top: 8px;
 }
 
+.eg-publication-actions a.eg-publication-action-poster {
+  text-transform: none;
+}
+
 .eg-publications-compact .eg-publication-card {
   padding-bottom: 14px;
   padding-top: 14px;
@@ -2513,7 +2517,8 @@ main > section[id],
 
 .eg-publications-compact .eg-publication-card .eg-publication-abstract,
 .eg-publications-compact .eg-publication-card .eg-publication-tags,
-.eg-publications-compact .eg-publication-card .eg-publication-actions,
+.eg-publications-compact .eg-publication-card .eg-publication-actions:not(:has(> .eg-publication-action-poster)),
+.eg-publications-compact .eg-publication-card .eg-publication-actions > :not(.eg-publication-action-poster),
 .eg-publications-compact .eg-publication-card .eg-publication-note {
   display: none;
 }

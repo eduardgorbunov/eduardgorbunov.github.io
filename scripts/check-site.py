@@ -2652,7 +2652,7 @@ def check_homepage_news() -> list[str]:
         '"@id": "https://eduardgorbunov.github.io/#news-page"',
         '"@id": "https://eduardgorbunov.github.io/#recent-news"',
         '"name": "Recent news updates"',
-        '"numberOfItems": 15',
+        '"numberOfItems": 16',
         '"itemListOrder": "https://schema.org/ItemListOrderDescending"',
         '"url": "https://eduardgorbunov.github.io/#news-2026-normalized-gradient-descent-last-iterate"',
         '"url": "https://eduardgorbunov.github.io/#news-2026-neurips-acceptances"',
@@ -2915,7 +2915,7 @@ def check_homepage_news() -> list[str]:
         if snippet not in page_text:
             errors.append(f"index.html: missing compact news shortcut {snippet!r}")
     required_year_links = [
-        '<a href="#news-2026-frozen-fjord">2026</a>',
+        '<a href="#news-2026-iclr-2027-acceptances">2026</a>',
         '<a href="#news-2025-dp-clipped-sgd">2025</a>',
         '<a href="#news-2024-neurips-preprint">2024</a>',
         '<a href="#news-2023-11-28-new-preprints-a-talk-and-neurips-2023-papers">2023</a>',
@@ -3060,7 +3060,7 @@ def check_publications() -> list[str]:
         '<section class="eg-publication-overview" id="publication-overview" aria-label="Publication overview" role="list">',
         '<section class="eg-conference-summary" id="major-ai-conferences" aria-label="My major AI conference paper counts">',
         '<div class="eg-conference-summary-header">',
-        '<small>Where my papers appeared</small>',
+        '<small>Includes accepted papers</small>',
         '<form class="eg-publication-controls" id="publication-filters" role="search" aria-label="Publication filters">',
         '<div class="eg-filter-heading">',
         '<h2 id="publication-filters-heading">Filter publications</h2>',
